@@ -1,0 +1,17 @@
+{
+  "name": "nexora-pos-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nexora POS - serveur API (Node.js + Microsoft SQL Server)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "init-db": "node init-db.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "mssql": "^11.0.1"
+  }
+}
